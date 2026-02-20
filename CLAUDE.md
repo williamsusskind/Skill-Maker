@@ -1,6 +1,6 @@
 # Skill Maker
 
-A collection of 24 Claude Code skills organized in `.claude/skills/`.
+A collection of 27 Claude Code skills organized in `.claude/skills/`.
 
 ## Project Structure
 
@@ -32,7 +32,7 @@ A collection of 24 Claude Code skills organized in `.claude/skills/`.
 |----------|--------|
 | API & SDK Integration | api-scaffold, tool-builder, mcp-server-builder, batch-processor, prompt-engineer |
 | Agent Architecture | build-agent, build-subagent, eval-builder |
-| Development Workflow | code-reviewer, debug-investigator, test-generator, refactor-planner, git-workflow, migration-planner, perf-optimizer |
+| Development Workflow | code-reviewer, debug-investigator, test-generator, refactor-planner, git-workflow, migration-planner, perf-optimizer, ci-cd-builder, docker-builder |
 | Project & Knowledge | project-organizer, doc-generator, skill-linter, dep-auditor, context-preserver, md-optimizer |
 | UI & Design | ui-builder, ui-ux-auditor |
-| Meta | create-skill |
+| Meta | create-skill, export-skills |

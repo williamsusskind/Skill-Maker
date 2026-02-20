@@ -1,6 +1,6 @@
 # Skill Maker
 
-A collection of 24 reusable skills for [Claude Code](https://docs.anthropic.com/en/docs/claude-code), Anthropic's CLI tool. Includes a meta-skill (`create-skill`) that builds new skills from plain-language requirements.
+A collection of 27 reusable skills for [Claude Code](https://docs.anthropic.com/en/docs/claude-code), Anthropic's CLI tool. Includes a meta-skill (`create-skill`) that builds new skills from plain-language requirements.
 
 ## Usage
 
@@ -44,6 +44,8 @@ Run any skill by typing `/<skill-name>` in Claude Code.
 | `git-workflow` | Branch strategy, conventional commits, PR templates |
 | `migration-planner` | Framework upgrades, API migrations, DB schema changes |
 | `perf-optimizer` | Performance profiling and optimization |
+| `ci-cd-builder` | CI/CD pipeline configs (GitHub Actions, GitLab CI, Bitbucket) |
+| `docker-builder` | Dockerfiles, docker-compose, multi-stage builds |
 
 ### Project & Knowledge Management
 | Skill | Description |
@@ -65,6 +67,7 @@ Run any skill by typing `/<skill-name>` in Claude Code.
 | Skill | Description |
 |-------|-------------|
 | `create-skill` | Builds new skills from user requirements |
+| `export-skills` | Copy selected skills into other projects |
 
 ## Project Structure
 
